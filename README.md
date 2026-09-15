@@ -2,7 +2,7 @@
 
 # Hi, I'm Victor 👋
 
-Full-Stack Software Engineer building scalable web applications with Ruby on Rails, Hotwire, and React.
+Full-Stack Senior Software Engineer building scalable web applications with Ruby on Rails, Hotwire, and React.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-enoma-0ab59b1a5/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/VictorEnoma2)
