@@ -15,8 +15,6 @@ Full-Stack Senior Software Engineer building scalable web applications with Ruby
 
 ## About Me
 
-## Hi, I'm Victor 👋
-
 I'm a software engineer who enjoys building systems end to end, from the database up to the interface.
 
 Most of my work sits where software meets money: fraud detection, compliance, and financial automation. I like problems where correctness matters and the details aren't optional.
