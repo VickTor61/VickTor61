@@ -15,13 +15,23 @@ Full-Stack Senior Software Engineer building scalable web applications with Ruby
 
 ## About Me
 
-I'm a software engineer who enjoys working across the full stack, from data models and APIs to responsive, interactive interfaces.
+## Hi, I'm Victor 👋
 
-- Currently building StationOS at Rayyan
-- Working with Ruby on Rails, Hotwire, and React
-- Experienced with relational and in-memory data stores, plus message queues for asynchronous processing
-- Interested in clean architecture, performance, and developer experience
-- Outside of work, I sharpen my problem-solving skills on LeetCode and HackerRank
+I'm a software engineer who enjoys building systems end to end, from the database up to the interface.
+
+Most of my work sits where software meets money: fraud detection, compliance, and financial automation. I like problems where correctness matters and the details aren't optional.
+
+Lately I've been exploring how AI fits into everyday engineering: building with it, and building tools to measure how well it actually works.
+
+**Currently building**
+- [Beerus](https://github.com/evolutionlabs-core/beerus), Nigeria bank financial system, including cbn, nibss settlement and open banking infra
+- [Balance](https://github.com/evolutionlabs-core/balance), agentic double entry accounting app
+
+**Things I care about:** clean architecture, fast software, and tools that are pleasant to use.
+
+**Off the clock:** working through algorithm puzzles for fun.
+
+**Connect with me:** [X / Twitter](https://x.com/VictorEnoma2) · [LinkedIn](https://www.linkedin.com/in/victor-enoma-0ab59b1a5/)
 
 ---
 
@@ -34,6 +44,8 @@ I'm a software engineer who enjoys working across the full stack, from data mode
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 **Frameworks & Libraries**
 
@@ -41,19 +53,30 @@ I'm a software engineer who enjoys working across the full stack, from data mode
 ![Hotwire](https://img.shields.io/badge/Hotwire-FF3366?style=flat-square&logo=turbo&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 **Data & Infrastructure**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**AI Tools**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&logoColor=white)
+![Promptfoo](https://img.shields.io/badge/Promptfoo-Evals-0F172A?style=flat-square&logoColor=white)
 
 ---
 
