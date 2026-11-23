@@ -60,6 +60,7 @@ Lately I've been exploring how AI fits into everyday engineering: building with 
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
 **Tools**
 
@@ -79,10 +80,12 @@ Lately I've been exploring how AI fits into everyday engineering: building with 
 ## GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=VickTor61&show_icons=true&theme=default&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VickTor61&layout=compact&hide_border=true" width="40%" />
+<img src="https://github-readme-stats.vercel.app/api?username=VickTor61&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VickTor61&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
 <br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VickTor61&theme=default&hide_border=true" width="60%" />
+<img src="https://streak-stats.demolab.com/?user=VickTor61&theme=tokyonight&hide_border=true" width="60%" />
+<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VickTor61&theme=tokyo-night&hide_border=true" width="96%" />
 </div>
 
 ---
