@@ -87,15 +87,3 @@ Lately I've been exploring how AI fits into everyday engineering: building with 
 <br/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=VickTor61&theme=tokyo-night&hide_border=true" width="96%" />
 </div>
-
----
-
-<div align="center">
-
-### Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-enoma-0ab59b1a5/)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/VictorEnoma2)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vickjunior2002@gmail.com)
-
-</div>
