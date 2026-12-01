@@ -74,16 +74,3 @@ Lately I've been exploring how AI fits into everyday engineering: building with 
 ![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&logoColor=white)
 ![Promptfoo](https://img.shields.io/badge/Promptfoo-Evals-0F172A?style=flat-square&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=VickTor61&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VickTor61&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=VickTor61&theme=tokyonight&hide_border=true" width="60%" />
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VickTor61&theme=tokyo-night&hide_border=true" width="96%" />
-</div>
